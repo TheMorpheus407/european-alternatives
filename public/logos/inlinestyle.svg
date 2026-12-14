@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#3c6dc3"/>
+  <text x="32" y="42" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">IS</text>
+  <text x="74" y="41" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#1a1a1a">InlineStyle</text>
+</svg>
